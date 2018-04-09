@@ -14,7 +14,7 @@ Ayuda a identificar al niño este estado:
 - Podría vincularse a una app que lleve registro de la respuesta contabilizando estos “estados alterados” 
 … a modo de un diario de emociones. Definir: Para el padre o el niño.
 
-**Aplicación **
+**Aplicación**
 La app debería funcionar para desarrollar la inteligencia emocional, enseñando al niño cómo actuar frente a estos estados. (Método tortuga / Control de emociones)
 Investigar: Cómo funcionan productos actuales para identificar emociones / inteligencia emocional.
 Investigar: ¿Cómo se regulan los comportamientos agresivos? ¿Cómo puedo trasladar eso a un producto para el niño?
